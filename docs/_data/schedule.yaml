@@ -160,7 +160,16 @@
     - topic: CLRS 24
       link: https://ebookcentral-proquest-com.proxy1.library.virginia.edu/lib/UVA/detail.action?docID=6925615
 - topic: Hardness, Completeness
+  lectures:
+    - title: PDF
+      link: https://canvas.its.virginia.edu/files/21926834/download?download_frd=1&verifier=b3b267a9-a076-4b05-bcb2-317be0417ddf 
 - topic: Machine Learning 
-- topic: Machine Learning, Ethics, Finale
+  lectures:
+    - title: PDF
+      link: https://canvas.its.virginia.edu/files/21984322/download?download_frd=1&verifier=1499d085-fba6-46b9-882a-afbc4548a657
+- topic: Machine Learning, Finale
+  lectures:
+    - title: PDF
+      link: https://canvas.its.virginia.edu/files/21984322/download?download_frd=1&verifier=1499d085-fba6-46b9-882a-afbc4548a657
 - topic: Quiz 5 
   date: 12/11/2026
