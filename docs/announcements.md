@@ -9,6 +9,19 @@ nav_order: 4
 
 This pages holds all the announcements presented at the start of lecture periods.  Note that emails are intentionally removed, since this is a public page.  You can find those emails on the [Canvas landing page]().
 
+### Lecture 26: Tuesday, December 1, 2026
+
+- PA5, PS9, and PS10 all out now
+    - PS9 due tomorrow
+    - PA5, PS10 due next Tuesday (last day of class!)
+- Quiz 4 released
+    - Average: 66.3%, Std dev: 17.5
+    - Bonuses applied to even out averages on 1D and 2D DP questions
+    - Stop by office hours to review your quiz answers
+- Quiz 5 will happen around our final exam day (Dec 11)
+    - More details to come!
+
+
 ### Lecture 23: Tuesday, November 17, 2026
 
 - PS8 out, due Wednesday, November 18, 2026
