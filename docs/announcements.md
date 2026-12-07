@@ -9,6 +9,40 @@ nav_order: 4
 
 This pages holds all the announcements presented at the start of lecture periods.  Note that emails are intentionally removed, since this is a public page.  You can find those emails on the [Canvas landing page]().
 
+### Lecture 28: Tuesday, December 8, 2026
+
+- PA5, PS10 out, due tonight
+- Quiz 5 will be taken during our Final Exam day(s)
+    - Sign up for the Final Exam slot on PrairieTest (not Quiz 5 slots)
+    - 50-minute time slots on Thursday and Friday (Dec 10-11)
+
+
+### Lecture 27: Thursday, December 3, 2026
+
+- PA5, PS10 out, due Tuesday, December 8 (Last Day of Class)
+- Quiz 5 administration
+    - Quiz 5 will be taken during our Final Exam day(s)
+    - Sign up for the Final Exam slot on PrairieTest (not Quiz 5 slots)
+    - 50-minute time slots on Thursday and Friday (Dec 10-11)
+    - A note on proof block questions:
+        - The first correct block will always start with "We start by…" 
+        - If indentation is required by the question:
+        - It will be indicated in the instructions
+        - If a block ends in a colon, at least the next block must be indented 
+- Quiz 5 content: 4 questions
+    - Constructing Reductions
+        - Create an algorithm to solve a new problem by reducing it to a known problem (using proof blocks)
+    - Max Flow / Min Cut
+        - Run a max flow algorithm on a given graph, using and updating the residual graph stored as an adjacency matrix.
+        - Note that edges are one-directional, and the matrix stores forward and backward edges of the residual graph
+        - Find max flow and min cut.  Read directions carefully for min cut.
+    - Multiple choice questions on Reductions, Max Flow, Min Cut, Complexity classes and NP Completeness, Machine Learning
+        - True/False, choose one, choose many
+    - ML or Reduction Algorithms from class
+        - Specify an algorithm we've seen (using proof blocks)
+        - Machine Learning: k-means clustering, k-nearest neighbors
+        - Reductions: edge disjoint paths to max flow, vertex disjoint paths to edge disjoint paths, max bipartite matching to max flow
+
 ### Lecture 26: Tuesday, December 1, 2026
 
 - PA5, PS9, and PS10 all out now
